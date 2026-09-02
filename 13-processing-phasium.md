@@ -1,5 +1,4 @@
 # 13. Processing Phasium
-***Put your industrialization to the test by fully processing phasium, a mysterious purple material.***
 
 ## West side: overcomplicated processing
 
