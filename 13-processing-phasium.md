@@ -13,7 +13,7 @@ Balanced equations:
  ( 100 B [Acid solution]                   +   100 B [Napalm]                           --->   10  B [Pressurized acid solution]                                                    )
 
    80  B [Steam]                           +   10  B [Pressurized acid solution]
-                                           +   30  I [Phasium crystal]                  --->   10  I [Pure phasium ingot]                +   10  B [Heated phasium solution]
+                                           +   30  I [Phasium crystal]                  --->   90  I [Pure phasium ingot]                +   10  B [Heated phasium solution]
 
    10  B [Heated phasium solution]         +   150 B [Hydrogen chloride]                --->   50  B [Acidic phasium solution]
    
